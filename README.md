@@ -21,3 +21,7 @@ When the paper you are reading has a retraction-type notice on record, a red bar
 
 ## Data and credit
 Crossref metadata (https://www.crossref.org), including the Retraction Watch database. Not affiliated with or endorsed by Crossref or Retraction Watch. Before publishing, re-read their current terms and keep the credit.
+
+## سازنده و پشتیبانی
+ساخته و توسعه‌یافته توسط Dr. Fzarei، با حمایت مرکز پژوهش و سبک زندگی دانشگاه تربیت مدرس.
+تماس: [f.zarei@modares.ac.ir](mailto:f.zarei@modares.ac.ir)
